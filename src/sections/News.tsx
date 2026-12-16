@@ -2,6 +2,12 @@ import { Link } from 'react-router-dom';
 
 const NEWS_ITEMS = [
   {
+    date: '2026 November',
+    title: 'Zhicong joins the CHI PLAY 2027 organizing committee',
+    text: 'Zhicong Lu will serve as Web Chair for CHI PLAY 2027.',
+    href: 'https://chiplay.acm.org/2027/',
+  },
+  {
     date: '2026 September',
     title: 'Paper accepted to CoRL 2026',
     text: 'Our paper “C³ache: Accelerating World Action Models with Cross Inference Chunk Cache” was accepted to CoRL 2026. The full paper is now available on arXiv.',
