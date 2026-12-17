@@ -26,6 +26,14 @@ const NEWS: NewsItem[] = [
     linkLabel: 'CHI PLAY 2027',
   },
   {
+    title: 'Zhicong joins the HAIC 2027 organizing committee',
+    date: '2026 October',
+    excerpt: 'Zhicong Lu will serve as Sponsorship Chair for HAIC 2027.',
+    tag: 'Conference',
+    link: 'https://haic.cc',
+    linkLabel: 'HAIC 2027',
+  },
+  {
     title: 'Paper accepted to CoRL 2026',
     date: '2026 September',
     excerpt: '“C³ache: Accelerating World Action Models with Cross Inference Chunk Cache,” by Weisen Zhao, Lam Nguyen, Zhicong Lu, and Yuzhang Shang, has been accepted to CoRL 2026. The full paper is now available on arXiv.',

@@ -8,6 +8,12 @@ const NEWS_ITEMS = [
     href: 'https://chiplay.acm.org/2027/',
   },
   {
+    date: '2026 October',
+    title: 'Zhicong joins the HAIC 2027 organizing committee',
+    text: 'Zhicong Lu will serve as Sponsorship Chair for HAIC 2027.',
+    href: 'https://haic.cc',
+  },
+  {
     date: '2026 September',
     title: 'Paper accepted to CoRL 2026',
     text: 'Our paper “C³ache: Accelerating World Action Models with Cross Inference Chunk Cache” was accepted to CoRL 2026. The full paper is now available on arXiv.',
