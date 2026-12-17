@@ -44,7 +44,7 @@ export default function Footer() {
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4" style={{ borderTop: '1px solid rgba(255,255,255,0.1)' }}>
           <p className="text-[13px]" style={{ color: 'rgba(255,255,255,0.35)' }}>&copy; 2026 DEER Lab</p>
           <p className="text-[13px]" style={{ color: 'rgba(255,255,255,0.35)' }}>
-            Digital Experience and Embodied Research Lab
+            Digital Engagement and Empowerment Research Lab
           </p>
         </div>
       </div>

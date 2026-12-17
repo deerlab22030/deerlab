@@ -96,7 +96,7 @@ export default function Hero() {
             </h1>
 
             <p ref={bodyRef} className="text-[17px] leading-relaxed max-w-[460px] mb-8" style={{ opacity: 0, color: 'rgba(255,255,255,0.7)' }}>
-              Digital Experience and Embodied Research Lab studies how digital platforms and AI systems help people preserve culture, build community, and create meaning together.
+              Digital Engagement and Empowerment Research Lab studies how digital platforms and AI systems help people preserve culture, build community, and create meaning together.
             </p>
           </div>
         </div>
