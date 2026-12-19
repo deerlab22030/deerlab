@@ -3,18 +3,7 @@ import { Link } from 'react-router-dom';
 import Nav from '../sections/Nav';
 import Footer from '../sections/Footer';
 import MouseGlow from '../components/MouseGlow';
-
-const BLOG_POSTS = [
-  {
-    slug: 'beyond-irony-emnlp-2026',
-    title: 'Beyond Irony: Our Social-Pragmatic Inference Benchmark Accepted to EMNLP 2026',
-    date: 'August 26, 2026',
-    author: 'Shiwei Hong',
-    excerpt: 'What does it take for a language model to move beyond recognizing irony and actually understand what people mean in context?',
-    image: `${import.meta.env.BASE_URL}images/blog/social-pragmatic-benchmark-examples.png`,
-    tag: 'Research',
-  },
-];
+import { BLOG_POSTS } from '../blogPosts';
 
 export default function BlogPage() {
   useEffect(() => {
@@ -42,7 +31,7 @@ export default function BlogPage() {
               .map((post) => (
                 <article key={post.slug} className="blog-module overflow-hidden rounded-[24px] border bg-white md:grid md:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)]" style={{ borderColor: 'var(--border-dark)' }}>
                   <Link to={`/blog/${post.slug}`} className="block overflow-hidden bg-[#f2f1ed]">
-                    <img src={post.image} alt="Representative diagnostic items from the social-pragmatic inference benchmark" className="h-full min-h-[260px] w-full object-contain p-4 md:min-h-[360px] md:p-7" />
+                    <img src={post.image} alt={post.alt} className="h-full min-h-[260px] w-full object-contain p-4 md:min-h-[360px] md:p-7" />
                   </Link>
                   <div className="flex flex-col justify-between p-7 md:p-10 lg:p-12">
                     <div>
@@ -55,7 +44,7 @@ export default function BlogPage() {
                       </h2>
                       <p className="mt-5 text-[17px] leading-[1.7]" style={{ color: 'var(--text-secondary)' }}>{post.excerpt}</p>
                     </div>
-                    <div className="mt-9 flex items-center justify-between gap-4 border-t pt-5" style={{ borderColor: 'var(--border)' }}>
+                    <div className="mt-9 flex flex-wrap items-center justify-between gap-4 border-t pt-5" style={{ borderColor: 'var(--border)' }}>
                       <span className="text-[14px] font-medium">By {post.author}</span>
                       <Link to={`/blog/${post.slug}`} className="text-[14px] font-semibold underline underline-offset-4" style={{ color: 'var(--accent-green)' }}>Read article</Link>
                     </div>

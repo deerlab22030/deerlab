@@ -18,6 +18,14 @@ type NewsItem = {
 
 const NEWS: NewsItem[] = [
   {
+    title: 'Paper accepted to CHI 2027',
+    date: '2026 December',
+    excerpt: '“Living with Domestic Volumetric AI Companions: Feature and Role Expectations in Early-Adopter Communities,” by Shiwei Hong, Siying Hu, Lingyao Li, Sanchari Das, and Zhicong Lu, has been accepted to CHI 2027.',
+    tag: 'Publication',
+    internalLink: '/blog/domestic-ai-companions-chi-2027',
+    linkLabel: 'Read the story on our blog',
+  },
+  {
     title: 'Zhicong joins the CHI PLAY 2027 organizing committee',
     date: '2026 November',
     excerpt: 'Zhicong Lu will serve as Web Chair for CHI PLAY 2027.',

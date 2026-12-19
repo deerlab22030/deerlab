@@ -7,6 +7,7 @@ import HomePage from './pages/HomePage';
 import ResearchPage from './pages/ResearchPage';
 import TeamPage from './pages/TeamPage';
 import NewsPage from './pages/NewsPage';
+import { BLOG_POSTS } from './blogPosts';
 import BlogPage from './pages/BlogPage';
 import BlogPostPage from './pages/BlogPostPage';
 import WorkWithUsPage from './pages/WorkWithUsPage';
@@ -31,7 +32,9 @@ function App() {
         <Route path="/research" element={<PageMotion><ResearchPage /></PageMotion>} />
         <Route path="/team" element={<PageMotion><TeamPage /></PageMotion>} />
         <Route path="/blog" element={<PageMotion><BlogPage /></PageMotion>} />
-        <Route path="/blog/beyond-irony-emnlp-2026" element={<PageMotion><BlogPostPage /></PageMotion>} />
+        {BLOG_POSTS.map(post => (
+          <Route key={post.slug} path={`/blog/${post.slug}`} element={<PageMotion><BlogPostPage post={post} /></PageMotion>} />
+        ))}
         <Route path="/work-with-us" element={<PageMotion><WorkWithUsPage /></PageMotion>} />
       </Routes>
     </HashRouter>

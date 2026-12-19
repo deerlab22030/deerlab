@@ -2,6 +2,13 @@ import { Link } from 'react-router-dom';
 
 const NEWS_ITEMS = [
   {
+    date: '2026 December',
+    title: 'Paper accepted to CHI 2027',
+    text: 'What should an AI companion do when nobody is home? Read about our study of domestic volumetric AI companions on the blog.',
+    href: '/blog/domestic-ai-companions-chi-2027',
+    internal: true,
+  },
+  {
     date: '2026 November',
     title: 'Zhicong joins the CHI PLAY 2027 organizing committee',
     text: 'Zhicong Lu will serve as Web Chair for CHI PLAY 2027.',
