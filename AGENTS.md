@@ -5,6 +5,10 @@
 - Preserve the existing disclosures that the homepage hero video was generated with Grok and the research page images were generated with GPT-Image2.
 - This requirement applies in every task and new chat working in this repository. It does not apply to read-only inspection or analysis that makes no website changes.
 
+## Research blog bylines
+
+- Unless the user specifies otherwise, credit only the paper's first author on the blog listing and article page. Preserve the full paper author list in news items and citations.
+
 ## People page maintenance
 
 - Edit People page records in `src/pages/TeamPage.tsx`. Array order is the display order; preserve the user's established order rather than sorting alphabetically or putting new members first.

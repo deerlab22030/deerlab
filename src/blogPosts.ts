@@ -3,7 +3,7 @@ export const BLOG_POSTS = [
     slug: 'domestic-ai-companions-chi-2027',
     title: 'Living with Domestic Volumetric AI Companions',
     date: 'December 19, 2026',
-    author: 'Shiwei Hong, Siying Hu, Lingyao Li, Sanchari Das, and Zhicong Lu',
+    author: 'Shiwei Hong',
     venue: 'CHI 2027',
     excerpt: 'What should an AI companion do when nobody is home? In our CHI 2027 paper, we explore what early adopters expect from a character that lives on their desk.',
     image: `${import.meta.env.BASE_URL}images/blog/chi-2027-teaser.png`,
